@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "Private Bengali personal Android voice and AI assistant with online Gemini intelligence, offline command fallback, device control, security confirmations, and local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

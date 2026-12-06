@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Nexora AI</string>
+    <string name="accessibility_service_label">NEXORA AI অ্যাক্সেসিবিলিটি সহায়ক</string>
+    <string name="accessibility_service_description">মালিকের সুস্পষ্ট অনুমতির ভিত্তিতে শুধুমাত্র নির্ধারিত নেভিগেশন ও UI অটোমেশন (যেমন হোম, ব্যাক, রিসেন্ট অ্যাপস, নোটিফিকেশন প্যানেল খোলা) কাজ সম্পন্ন করার জন্য ব্যবহৃত হয়। কোনো পাসওয়ার্ড, পিন বা ব্যক্তিগত তথ্য সংগ্রহ করে না।</string>
+    <string name="channel_connectivity_name">নেটওয়ার্ক ও সিস্টেম স্ট্যাটাস</string>
+    <string name="channel_connectivity_desc">ইন্টারনেট সংযোগ পুনরায় চালু হলে NEXORA AI-এর স্বাগত বার্তা</string>
+    <string name="channel_reminder_name">রিমাইন্ডার ও ঘোষণা</string>
+    <string name="channel_reminder_desc">ব্যবহারকারীর নির্ধারিত রিমাইন্ডার ও সময়সূচি অনুযায়ী ঘোষণা</string>
+    <string name="channel_orb_service_name">ফ্লোটিং AI অরব সার্ভিস</string>
+    <string name="channel_orb_service_desc">অন্যান্য অ্যাপের ওপর ভাসমান NEXORA AI অরব চালু রাখার জন্য</string>
+    <string name="firebase_notice_banner">অনলাইন Gemini AI চালু করতে Firebase সংযোগ প্রয়োজন — বর্তমানে অফলাইন কমান্ড ইঞ্জিন ও নমুনা AI উত্তর সক্রিয় আছে।</string>
+    <string name="security_refusal_credentials">নিরাপত্তা নীতি: NEXORA AI কখনোই ব্যাংক পাসওয়ার্ড, OTP, PIN বা পেমেন্ট তথ্য সংরক্ষণ বা প্রক্রিয়াকরণ করে না।</string>
+    <string name="permission_mic_required">ভয়েস কমান্ড শুনতে মাইক্রোফোন (RECORD_AUDIO) অনুমতি প্রয়োজন।</string>
+    <string name="permission_contacts_required">কন্টাক্ট খুঁজে কল বা মেসেজ প্রস্তুত করতে কন্টাক্ট (READ_CONTACTS) অনুমতি প্রয়োজন।</string>
+    <string name="permission_notifications_required">রিমাইন্ডার ও অনলাইন অ্যালার্ট দেখাতে নোটিফিকেশন অনুমতি প্রয়োজন।</string>
+    <string name="permission_overlay_required">অন্য অ্যাপের ওপর ভাসমান অরব দেখাতে Display over other apps (SYSTEM_ALERT_WINDOW) অনুমতি প্রয়োজন।</string>
+</resources>

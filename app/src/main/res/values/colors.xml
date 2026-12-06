@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexora_space_bg">#FF050B16</color>
+    <color name="nexora_surface">#FF0B1528</color>
+    <color name="nexora_cyan">#FF00E5FF</color>
+    <color name="nexora_blue">#FF2979FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
